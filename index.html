@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardápio Digital — Restaurante Sabor & Cia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 1. Cabeçalho -->
+  <header class="cabecalho">
+    <h1>Restaurante Sabor &amp; Cia</h1>
+    <p>Comida caseira com preço justo. Monte seu pedido abaixo.</p>
+  </header>
+
+  <main>
+    <!-- 2. Filtro por categoria -->
+    <section class="categorias">
+      <h2>Categorias</h2>
+      <div class="botoes-categoria" id="botoesCategoria">
+        <!-- Botões criados pelo JavaScript -->
+      </div>
+    </section>
+
+    <!-- 3. Grid de itens do cardápio -->
+    <section class="cardapio">
+      <h2>Cardápio</h2>
+      <div class="grid-itens" id="gridItens">
+        <!-- Cards criados pelo JavaScript com map() -->
+      </div>
+    </section>
+
+    <!-- 4. Resumo do pedido -->
+    <aside class="resumo-pedido">
+      <h2>Seu pedido</h2>
+      <p class="contador">Itens adicionados: <span id="qtdItens">0</span></p>
+      <ul id="listaPedido" class="lista-pedido"></ul>
+      <p class="total">
+        Valor total: <strong id="valorTotal">R$ 0,00</strong>
+      </p>
+      <button type="button" class="btn-finalizar" id="btnFinalizar">
+        Finalizar pedido
+      </button>
+    </aside>
+  </main>
+
+  <footer class="rodape">
+    <p>Trabalho prático — HTML, CSS e JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

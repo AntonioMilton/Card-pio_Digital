@@ -1,0 +1,202 @@
+/* Estilo simples, fácil de entender */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  margin: 0;
+  background: #f5f0e8;
+  color: #333;
+  line-height: 1.5;
+}
+
+.cabecalho {
+  background: #8b4513;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+.cabecalho h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+}
+
+.cabecalho p {
+  margin: 0;
+  opacity: 0.95;
+  font-size: 1rem;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  border-bottom: 2px solid #8b4513;
+  padding-bottom: 0.35rem;
+  margin-top: 1.5rem;
+}
+
+/* Botões de categoria */
+.botoes-categoria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.btn-categoria {
+  padding: 0.5rem 1rem;
+  border: 2px solid #8b4513;
+  background: #fff;
+  color: #8b4513;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+.btn-categoria:hover {
+  background: #fff5eb;
+}
+
+.btn-categoria.ativo {
+  background: #8b4513;
+  color: #fff;
+}
+
+/* Grid dos pratos */
+.grid-itens {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.card-item {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.75rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.card-item img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 4px;
+  background: #eee;
+}
+
+.card-item h3 {
+  font-size: 1.05rem;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.card-item .descricao {
+  font-size: 0.85rem;
+  color: #555;
+  margin: 0 0 0.5rem;
+}
+
+.card-item .preco {
+  font-weight: bold;
+  color: #8b4513;
+  margin: 0.5rem 0;
+}
+
+.btn-adicionar {
+  width: 100%;
+  padding: 0.5rem;
+  background: #2d6a2d;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.btn-adicionar:hover {
+  background: #245a24;
+}
+
+/* Resumo do pedido */
+.resumo-pedido {
+  background: #fff;
+  border: 2px solid #8b4513;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 2rem 0 1rem;
+}
+
+.lista-pedido {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 1rem;
+}
+
+.lista-pedido li {
+  padding: 0.35rem 0;
+  border-bottom: 1px dotted #ccc;
+  font-size: 0.95rem;
+}
+
+.linha-pedido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.linha-pedido span {
+  flex: 1;
+  min-width: 0;
+}
+
+.btn-remover {
+  flex-shrink: 0;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8rem;
+  border: 1px solid #a94442;
+  background: #fff;
+  color: #a94442;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-remover:hover {
+  background: #fde8e8;
+}
+
+.total {
+  font-size: 1.1rem;
+  margin: 0.75rem 0;
+}
+
+.btn-finalizar {
+  width: 100%;
+  padding: 0.65rem;
+  background: #8b4513;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-finalizar:hover {
+  background: #6d3410;
+}
+
+.rodape {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+  color: #666;
+}
